@@ -1,0 +1,62 @@
+[
+  {
+    "podcastName": "inteligencia ltda",
+    "episode": "Neymar Jr. - Inteligência Ltda #812",
+    "videoId": "gH72KlmPq90",
+    "categories": ["esporte", "futebol", "celebridades"]
+  },
+  {
+    "podcastName": "podpah",
+    "episode": "Mano Brown - Podpah #551",
+    "videoId": "Lk9QweRt123",
+    "categories": ["música", "rap", "cultura"]
+  },
+  {
+    "podcastName": "flow",
+    "episode": "Gustavo Guanabara - Flow #421",
+    "videoId": "Yt88AbCdEf1",
+    "categories": ["programação", "tecnologia", "educação"]
+  },
+  {
+    "podcastName": "venus",
+    "episode": "Bianca Andrade - Venus #198",
+    "videoId": "Mn45OpQr789",
+    "categories": ["beleza", "empreendedorismo", "internet"]
+  },
+  {
+    "podcastName": "flow",
+    "episode": "Casimiro Miguel - Flow #500",
+    "videoId": "ZX12CVbnm45",
+    "categories": ["humor", "futebol", "streamer"]
+  },
+  {
+    "podcastName": "poddelas",
+    "episode": "Juliette - PodDelas #302",
+    "videoId": "AsD34FgH567",
+    "categories": ["música", "reality show", "entretenimento"]
+  },
+  {
+    "podcastName": "inteligencia ltda",
+    "episode": "Sergio Sacani - Inteligência Ltda #620",
+    "videoId": "UiO98PlMn76",
+    "categories": ["ciência", "astronomia", "tecnologia"]
+  },
+  {
+    "podcastName": "flow",
+    "episode": "Paulo Muzy - Flow #410",
+    "videoId": "QwErTy56789",
+    "categories": ["saúde", "fitness", "medicina"]
+  },
+  {
+    "podcastName": "venus",
+    "episode": "Whindersson Nunes - Venus #277",
+    "videoId": "JkL56NmOp12",
+    "categories": ["humor", "internet", "celebridades"]
+  },
+  {
+    "podcastName": "podpah",
+    "episode": "Gaules - Podpah #488",
+    "videoId": "RtY67UiOp90",
+    "categories": ["games", "esports", "streamer"]
+  }
+]
